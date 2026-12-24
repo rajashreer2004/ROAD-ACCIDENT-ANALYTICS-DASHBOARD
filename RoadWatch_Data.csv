@@ -1,0 +1,433 @@
+﻿Record_ID,Country,State_UT,Administrative_Type,Year,Road_Category,Total_Accidents,Persons_Killed,Persons_Injured,Fatal_Accidents,Source_Annexures
+IN-2022-29-NH,India,Andaman and Nicobar Islands,Union Territory,2022,National Highways,43,11,39,11,Annexures 9-12
+IN-2022-29-OR,India,Andaman and Nicobar Islands,Union Territory,2022,Other Roads,54,6,52,6,Annexure 19
+IN-2022-29-SH,India,Andaman and Nicobar Islands,Union Territory,2022,State Highways,44,2,45,2,Annexures 14-17
+IN-2022-01-NH,India,Andhra Pradesh,State,2022,National Highways,8650,3793,8890,3439,Annexures 9-12
+IN-2022-01-OR,India,Andhra Pradesh,State,2022,Other Roads,7756,2631,7519,2499,Annexure 19
+IN-2022-01-SH,India,Andhra Pradesh,State,2022,State Highways,4843,1869,4931,1750,Annexures 14-17
+IN-2022-02-NH,India,Arunachal Pradesh,State,2022,National Highways,131,73,106,73,Annexures 9-12
+IN-2022-02-OR,India,Arunachal Pradesh,State,2022,Other Roads,25,31,32,12,Annexure 19
+IN-2022-02-SH,India,Arunachal Pradesh,State,2022,State Highways,71,44,48,38,Annexures 14-17
+IN-2022-03-NH,India,Assam,State,2022,National Highways,3244,1428,2541,1315,Annexures 9-12
+IN-2022-03-OR,India,Assam,State,2022,Other Roads,2021,931,1582,876,Annexure 19
+IN-2022-03-SH,India,Assam,State,2022,State Highways,1758,635,1514,646,Annexures 14-17
+IN-2022-04-NH,India,Bihar,State,2022,National Highways,4601,3953,3063,3636,Annexures 9-12
+IN-2022-04-OR,India,Bihar,State,2022,Other Roads,3772,2948,2326,2766,Annexure 19
+IN-2022-04-SH,India,Bihar,State,2022,State Highways,2428,1997,1679,1840,Annexures 14-17
+IN-2022-30-NH,India,Chandigarh,Union Territory,2022,National Highways,29,9,21,8,Annexures 9-12
+IN-2022-30-OR,India,Chandigarh,Union Territory,2022,Other Roads,208,74,182,71,Annexure 19
+IN-2022-30-SH,India,Chandigarh,Union Territory,2022,State Highways,0,0,0,0,Annexures 14-17
+IN-2022-05-NH,India,Chhattisgarh,State,2022,National Highways,4115,1885,3400,1703,Annexures 9-12
+IN-2022-05-OR,India,Chhattisgarh,State,2022,Other Roads,7024,2922,5992,2799,Annexure 19
+IN-2022-05-SH,India,Chhattisgarh,State,2022,State Highways,2140,1027,2303,944,Annexures 14-17
+IN-2022-31-NH,India,Dadra and Nagar Haveli and Daman and Diu,Union Territory,2022,National Highways,14,9,13,9,Annexures 9-12
+IN-2022-31-OR,India,Dadra and Nagar Haveli and Daman and Diu,Union Territory,2022,Other Roads,125,59,192,58,Annexure 19
+IN-2022-31-SH,India,Dadra and Nagar Haveli and Daman and Diu,Union Territory,2022,State Highways,57,22,68,21,Annexures 14-17
+IN-2022-32-NH,India,Delhi,Union Territory,2022,National Highways,799,252,717,242,Annexures 9-12
+IN-2022-32-OR,India,Delhi,Union Territory,2022,Other Roads,4853,1209,4484,1186,Annexure 19
+IN-2022-32-SH,India,Delhi,Union Territory,2022,State Highways,0,0,0,0,Annexures 14-17
+IN-2022-06-NH,India,Goa,State,2022,National Highways,1259,127,327,118,Annexures 9-12
+IN-2022-06-OR,India,Goa,State,2022,Other Roads,1306,99,558,93,Annexure 19
+IN-2022-06-SH,India,Goa,State,2022,State Highways,446,45,206,42,Annexures 14-17
+IN-2022-07-NH,India,Gujarat,State,2022,National Highways,3536,2109,3228,1899,Annexures 9-12
+IN-2022-07-OR,India,Gujarat,State,2022,Other Roads,8162,3244,7551,3059,Annexure 19
+IN-2022-07-SH,India,Gujarat,State,2022,State Highways,4053,2265,4310,2041,Annexures 14-17
+IN-2022-08-NH,India,Haryana,State,2022,National Highways,3727,2038,3197,1991,Annexures 9-12
+IN-2022-08-OR,India,Haryana,State,2022,Other Roads,5042,2119,3861,1849,Annexure 19
+IN-2022-08-SH,India,Haryana,State,2022,State Highways,1660,758,1461,753,Annexures 14-17
+IN-2022-09-NH,India,Himachal Pradesh,State,2022,National Highways,1258,443,1983,375,Annexures 9-12
+IN-2022-09-OR,India,Himachal Pradesh,State,2022,Other Roads,797,396,1241,330,Annexure 19
+IN-2022-09-SH,India,Himachal Pradesh,State,2022,State Highways,542,193,839,159,Annexures 14-17
+IN-2022-33-NH,India,Jammu and Kashmir,Union Territory,2022,National Highways,2378,259,2319,239,Annexures 9-12
+IN-2022-33-OR,India,Jammu and Kashmir,Union Territory,2022,Other Roads,3115,462,4185,353,Annexure 19
+IN-2022-33-SH,India,Jammu and Kashmir,Union Territory,2022,State Highways,599,84,1868,62,Annexures 14-17
+IN-2022-10-NH,India,Jharkhand,State,2022,National Highways,2125,1699,1410,1532,Annexures 9-12
+IN-2022-10-OR,India,Jharkhand,State,2022,Other Roads,1981,1387,1501,1294,Annexure 19
+IN-2022-10-SH,India,Jharkhand,State,2022,State Highways,1069,812,836,744,Annexures 14-17
+IN-2022-11-NH,India,Karnataka,State,2022,National Highways,13384,4164,16337,3758,Annexures 9-12
+IN-2022-11-OR,India,Karnataka,State,2022,Other Roads,16578,4260,18978,4050,Annexure 19
+IN-2022-11-SH,India,Karnataka,State,2022,State Highways,9800,3278,12839,3046,Annexures 14-17
+IN-2022-12-NH,India,Kerala,State,2022,National Highways,17627,1197,17799,1122,Annexures 9-12
+IN-2022-12-OR,India,Kerala,State,2022,Other Roads,16842,2134,20506,2055,Annexure 19
+IN-2022-12-SH,India,Kerala,State,2022,State Highways,9441,986,11002,927,Annexures 14-17
+IN-2022-34-NH,India,Ladakh,Union Territory,2022,National Highways,196,30,179,30,Annexures 9-12
+IN-2022-34-OR,India,Ladakh,Union Territory,2022,Other Roads,74,15,86,13,Annexure 19
+IN-2022-34-SH,India,Ladakh,Union Territory,2022,State Highways,104,17,81,17,Annexures 14-17
+IN-2022-35-NH,India,Lakshadweep,Union Territory,2022,National Highways,0,0,0,0,Annexures 9-12
+IN-2022-35-OR,India,Lakshadweep,Union Territory,2022,Other Roads,3,2,2,0,Annexure 19
+IN-2022-35-SH,India,Lakshadweep,Union Territory,2022,State Highways,0,0,0,0,Annexures 14-17
+IN-2022-13-NH,India,Madhya Pradesh,State,2022,National Highways,13860,4025,13911,3680,Annexures 9-12
+IN-2022-13-OR,India,Madhya Pradesh,State,2022,Other Roads,28743,6245,28786,5678,Annexure 19
+IN-2022-13-SH,India,Madhya Pradesh,State,2022,State Highways,11829,3157,12471,2825,Annexures 14-17
+IN-2022-14-NH,India,Maharashtra,State,2022,National Highways,9417,4923,8174,4459,Annexures 9-12
+IN-2022-14-OR,India,Maharashtra,State,2022,Other Roads,17064,6481,13647,6152,Annexure 19
+IN-2022-14-SH,India,Maharashtra,State,2022,State Highways,6902,3820,5418,3447,Annexures 14-17
+IN-2022-15-NH,India,Manipur,State,2022,National Highways,313,74,466,68,Annexures 9-12
+IN-2022-15-OR,India,Manipur,State,2022,Other Roads,88,30,174,20,Annexure 19
+IN-2022-15-SH,India,Manipur,State,2022,State Highways,107,23,177,21,Annexures 14-17
+IN-2022-16-NH,India,Meghalaya,State,2022,National Highways,157,98,204,88,Annexures 9-12
+IN-2022-16-OR,India,Meghalaya,State,2022,Other Roads,58,39,76,35,Annexure 19
+IN-2022-16-SH,India,Meghalaya,State,2022,State Highways,31,25,30,24,Annexures 14-17
+IN-2022-17-NH,India,Mizoram,State,2022,National Highways,77,72,59,55,Annexures 9-12
+IN-2022-17-OR,India,Mizoram,State,2022,Other Roads,21,14,15,15,Annexure 19
+IN-2022-17-SH,India,Mizoram,State,2022,State Highways,35,27,33,24,Annexures 14-17
+IN-2022-18-NH,India,Nagaland,State,2022,National Highways,304,55,192,48,Annexures 9-12
+IN-2022-18-OR,India,Nagaland,State,2022,Other Roads,50,8,37,7,Annexure 19
+IN-2022-18-SH,India,Nagaland,State,2022,State Highways,135,10,62,12,Annexures 14-17
+IN-2022-19-NH,India,Odisha,State,2022,National Highways,4317,2043,3746,1917,Annexures 9-12
+IN-2022-19-OR,India,Odisha,State,2022,Other Roads,4698,2150,4183,2021,Annexure 19
+IN-2022-19-SH,India,Odisha,State,2022,State Highways,2648,1274,2373,1202,Annexures 14-17
+IN-2022-36-NH,India,Puducherry,Union Territory,2022,National Highways,448,71,428,70,Annexures 9-12
+IN-2022-36-OR,India,Puducherry,Union Territory,2022,Other Roads,639,100,753,95,Annexure 19
+IN-2022-36-SH,India,Puducherry,Union Territory,2022,State Highways,94,10,101,10,Annexures 14-17
+IN-2022-20-NH,India,Punjab,State,2022,National Highways,2293,1881,1172,1754,Annexures 9-12
+IN-2022-20-OR,India,Punjab,State,2022,Other Roads,1957,1494,1101,1392,Annexure 19
+IN-2022-20-SH,India,Punjab,State,2022,State Highways,1888,1381,1051,1272,Annexures 14-17
+IN-2022-21-NH,India,Rajasthan,State,2022,National Highways,7093,4156,6924,3574,Annexures 9-12
+IN-2022-21-OR,India,Rajasthan,State,2022,Other Roads,12361,4724,11226,4503,Annexure 19
+IN-2022-21-SH,India,Rajasthan,State,2022,State Highways,4160,2224,4143,1984,Annexures 14-17
+IN-2022-22-NH,India,Sikkim,State,2022,National Highways,74,27,166,23,Annexures 9-12
+IN-2022-22-OR,India,Sikkim,State,2022,Other Roads,75,45,92,20,Annexure 19
+IN-2022-22-SH,India,Sikkim,State,2022,State Highways,62,20,96,15,Annexures 14-17
+IN-2022-23-NH,India,Tamil Nadu,State,2022,National Highways,18972,5978,21138,5582,Annexures 9-12
+IN-2022-23-OR,India,Tamil Nadu,State,2022,Other Roads,22500,5542,23178,5391,Annexure 19
+IN-2022-23-SH,India,Tamil Nadu,State,2022,State Highways,22633,6364,23387,6107,Annexures 14-17
+IN-2022-24-NH,India,Telangana,State,2022,National Highways,7505,3010,6949,2764,Annexures 9-12
+IN-2022-24-OR,India,Telangana,State,2022,Other Roads,11931,3729,11218,3558,Annexure 19
+IN-2022-24-SH,India,Telangana,State,2022,State Highways,2183,820,2042,735,Annexures 14-17
+IN-2022-25-NH,India,Tripura,State,2022,National Highways,241,105,224,99,Annexures 9-12
+IN-2022-25-OR,India,Tripura,State,2022,Other Roads,141,59,136,57,Annexure 19
+IN-2022-25-SH,India,Tripura,State,2022,State Highways,193,77,181,76,Annexures 14-17
+IN-2022-27-NH,India,Uttar Pradesh,State,2022,National Highways,14990,8479,10195,7582,Annexures 9-12
+IN-2022-27-OR,India,Uttar Pradesh,State,2022,Other Roads,14688,7711,10082,7120,Annexure 19
+IN-2022-27-SH,India,Uttar Pradesh,State,2022,State Highways,12068,6405,8264,5822,Annexures 14-17
+IN-2022-26-NH,India,Uttarakhand,State,2022,National Highways,827,545,908,448,Annexures 9-12
+IN-2022-26-OR,India,Uttarakhand,State,2022,Other Roads,591,348,523,263,Annexure 19
+IN-2022-26-SH,India,Uttarakhand,State,2022,State Highways,256,149,182,140,Annexures 14-17
+IN-2022-28-NH,India,West Bengal,State,2022,National Highways,3993,2017,3927,1860,Annexures 9-12
+IN-2022-28-OR,India,West Bengal,State,2022,Other Roads,7290,2793,6472,2653,Annexure 19
+IN-2022-28-SH,India,West Bengal,State,2022,State Highways,2403,1192,2444,1113,Annexures 14-17
+IN-2023-29-NH,India,Andaman and Nicobar Islands,Union Territory,2023,National Highways,39,6,38,6,Annexures 9-12
+IN-2023-29-OR,India,Andaman and Nicobar Islands,Union Territory,2023,Other Roads,55,13,62,12,Annexure 19
+IN-2023-29-SH,India,Andaman and Nicobar Islands,Union Territory,2023,State Highways,49,5,54,5,Annexures 14-17
+IN-2023-01-NH,India,Andhra Pradesh,State,2023,National Highways,8276,3806,8507,3432,Annexures 9-12
+IN-2023-01-OR,India,Andhra Pradesh,State,2023,Other Roads,7174,2444,7307,2332,Annexure 19
+IN-2023-01-SH,India,Andhra Pradesh,State,2023,State Highways,4499,1887,4595,1752,Annexures 14-17
+IN-2023-02-NH,India,Arunachal Pradesh,State,2023,National Highways,156,88,144,78,Annexures 9-12
+IN-2023-02-OR,India,Arunachal Pradesh,State,2023,Other Roads,51,19,44,15,Annexure 19
+IN-2023-02-SH,India,Arunachal Pradesh,State,2023,State Highways,80,38,69,31,Annexures 14-17
+IN-2023-03-NH,India,Assam,State,2023,National Highways,3427,1564,2770,1463,Annexures 9-12
+IN-2023-03-OR,India,Assam,State,2023,Other Roads,2244,1025,1693,983,Annexure 19
+IN-2023-03-SH,India,Assam,State,2023,State Highways,1750,707,1454,655,Annexures 14-17
+IN-2023-04-NH,India,Bihar,State,2023,National Highways,4925,4078,2901,3775,Annexures 9-12
+IN-2023-04-OR,India,Bihar,State,2023,Other Roads,3841,2998,2247,2826,Annexure 19
+IN-2023-04-SH,India,Bihar,State,2023,State Highways,2248,1797,1391,1685,Annexures 14-17
+IN-2023-30-NH,India,Chandigarh,Union Territory,2023,National Highways,11,4,11,4,Annexures 9-12
+IN-2023-30-OR,India,Chandigarh,Union Territory,2023,Other Roads,171,63,160,60,Annexure 19
+IN-2023-30-SH,India,Chandigarh,Union Territory,2023,State Highways,0,0,0,0,Annexures 14-17
+IN-2023-05-NH,India,Chhattisgarh,State,2023,National Highways,4144,1910,3539,1765,Annexures 9-12
+IN-2023-05-OR,India,Chhattisgarh,State,2023,Other Roads,7188,3178,6155,3019,Annexure 19
+IN-2023-05-SH,India,Chhattisgarh,State,2023,State Highways,2136,1078,2029,959,Annexures 14-17
+IN-2023-31-NH,India,Dadra and Nagar Haveli and Daman and Diu,Union Territory,2023,National Highways,3,2,3,2,Annexures 9-12
+IN-2023-31-OR,India,Dadra and Nagar Haveli and Daman and Diu,Union Territory,2023,Other Roads,119,44,179,43,Annexure 19
+IN-2023-31-SH,India,Dadra and Nagar Haveli and Daman and Diu,Union Territory,2023,State Highways,60,28,51,28,Annexures 14-17
+IN-2023-32-NH,India,Delhi,Union Territory,2023,National Highways,745,230,657,219,Annexures 9-12
+IN-2023-32-OR,India,Delhi,Union Territory,2023,Other Roads,5089,1227,4813,1213,Annexure 19
+IN-2023-32-SH,India,Delhi,Union Territory,2023,State Highways,0,0,0,0,Annexures 14-17
+IN-2023-06-NH,India,Goa,State,2023,National Highways,1125,102,345,95,Annexures 9-12
+IN-2023-06-OR,India,Goa,State,2023,Other Roads,1311,137,645,130,Annexure 19
+IN-2023-06-SH,India,Goa,State,2023,State Highways,410,51,188,47,Annexures 14-17
+IN-2023-07-NH,India,Gujarat,State,2023,National Highways,3607,2233,3049,2032,Annexures 9-12
+IN-2023-07-OR,India,Gujarat,State,2023,Other Roads,8683,3388,7945,3184,Annexure 19
+IN-2023-07-SH,India,Gujarat,State,2023,State Highways,4059,2233,4389,2009,Annexures 14-17
+IN-2023-08-NH,India,Haryana,State,2023,National Highways,3642,2033,2835,1796,Annexures 9-12
+IN-2023-08-OR,India,Haryana,State,2023,Other Roads,5453,2203,4101,2168,Annexure 19
+IN-2023-08-SH,India,Haryana,State,2023,State Highways,1368,732,1410,688,Annexures 14-17
+IN-2023-09-NH,India,Himachal Pradesh,State,2023,National Highways,1074,365,1581,305,Annexures 9-12
+IN-2023-09-OR,India,Himachal Pradesh,State,2023,Other Roads,760,347,1130,275,Annexure 19
+IN-2023-09-SH,India,Himachal Pradesh,State,2023,State Highways,419,177,593,147,Annexures 14-17
+IN-2023-33-NH,India,Jammu and Kashmir,Union Territory,2023,National Highways,2342,294,2456,284,Annexures 9-12
+IN-2023-33-OR,India,Jammu and Kashmir,Union Territory,2023,Other Roads,3226,508,4250,365,Annexure 19
+IN-2023-33-SH,India,Jammu and Kashmir,Union Territory,2023,State Highways,730,91,1763,81,Annexures 14-17
+IN-2023-10-NH,India,Jharkhand,State,2023,National Highways,1994,1672,1252,1498,Annexures 9-12
+IN-2023-10-OR,India,Jharkhand,State,2023,Other Roads,2277,1687,1660,1552,Annexure 19
+IN-2023-10-SH,India,Jharkhand,State,2023,State Highways,1044,814,673,749,Annexures 14-17
+IN-2023-11-NH,India,Karnataka,State,2023,National Highways,14270,4383,17360,4003,Annexures 9-12
+IN-2023-11-OR,India,Karnataka,State,2023,Other Roads,18214,4490,20502,4339,Annexure 19
+IN-2023-11-SH,India,Karnataka,State,2023,State Highways,10956,3448,14685,3261,Annexures 14-17
+IN-2023-12-NH,India,Kerala,State,2023,National Highways,10640,1056,12105,994,Annexures 9-12
+IN-2023-12-OR,India,Kerala,State,2023,Other Roads,26621,2085,29710,1988,Annexure 19
+IN-2023-12-SH,India,Kerala,State,2023,State Highways,10830,939,12505,902,Annexures 14-17
+IN-2023-34-NH,India,Ladakh,Union Territory,2023,National Highways,132,37,192,30,Annexures 9-12
+IN-2023-34-OR,India,Ladakh,Union Territory,2023,Other Roads,73,9,82,9,Annexure 19
+IN-2023-34-SH,India,Ladakh,Union Territory,2023,State Highways,84,13,66,10,Annexures 14-17
+IN-2023-35-NH,India,Lakshadweep,Union Territory,2023,National Highways,0,0,0,0,Annexures 9-12
+IN-2023-35-OR,India,Lakshadweep,Union Territory,2023,Other Roads,1,0,1,0,Annexure 19
+IN-2023-35-SH,India,Lakshadweep,Union Territory,2023,State Highways,0,0,0,0,Annexures 14-17
+IN-2023-13-NH,India,Madhya Pradesh,State,2023,National Highways,14561,4476,14393,4058,Annexures 9-12
+IN-2023-13-OR,India,Madhya Pradesh,State,2023,Other Roads,29145,6362,29082,5901,Annexure 19
+IN-2023-13-SH,India,Madhya Pradesh,State,2023,State Highways,11621,2960,12294,2786,Annexures 14-17
+IN-2023-14-NH,India,Maharashtra,State,2023,National Highways,10881,5780,9474,5116,Annexures 9-12
+IN-2023-14-OR,India,Maharashtra,State,2023,Other Roads,18306,6371,15337,6069,Annexure 19
+IN-2023-14-SH,India,Maharashtra,State,2023,State Highways,6056,3215,4953,2934,Annexures 14-17
+IN-2023-15-NH,India,Manipur,State,2023,National Highways,272,51,462,49,Annexures 9-12
+IN-2023-15-OR,India,Manipur,State,2023,Other Roads,71,13,106,13,Annexure 19
+IN-2023-15-SH,India,Manipur,State,2023,State Highways,55,9,66,9,Annexures 14-17
+IN-2023-16-NH,India,Meghalaya,State,2023,National Highways,114,78,109,74,Annexures 9-12
+IN-2023-16-OR,India,Meghalaya,State,2023,Other Roads,73,56,102,49,Annexure 19
+IN-2023-16-SH,India,Meghalaya,State,2023,State Highways,36,34,48,28,Annexures 14-17
+IN-2023-17-NH,India,Mizoram,State,2023,National Highways,57,47,47,41,Annexures 9-12
+IN-2023-17-OR,India,Mizoram,State,2023,Other Roads,8,13,20,8,Annexure 19
+IN-2023-17-SH,India,Mizoram,State,2023,State Highways,41,36,49,31,Annexures 14-17
+IN-2023-18-NH,India,Nagaland,State,2023,National Highways,201,60,160,49,Annexures 9-12
+IN-2023-18-OR,India,Nagaland,State,2023,Other Roads,25,7,23,7,Annexure 19
+IN-2023-18-SH,India,Nagaland,State,2023,State Highways,77,19,74,19,Annexures 14-17
+IN-2023-19-NH,India,Odisha,State,2023,National Highways,4587,2180,3997,2020,Annexures 9-12
+IN-2023-19-OR,India,Odisha,State,2023,Other Roads,5009,2409,4245,2302,Annexure 19
+IN-2023-19-SH,India,Odisha,State,2023,State Highways,2396,1150,2127,1073,Annexures 14-17
+IN-2023-36-NH,India,Puducherry,Union Territory,2023,National Highways,497,74,502,71,Annexures 9-12
+IN-2023-36-OR,India,Puducherry,Union Territory,2023,Other Roads,677,58,936,57,Annexure 19
+IN-2023-36-SH,India,Puducherry,Union Territory,2023,State Highways,134,17,140,17,Annexures 14-17
+IN-2023-20-NH,India,Punjab,State,2023,National Highways,2388,1895,1315,1731,Annexures 9-12
+IN-2023-20-OR,India,Punjab,State,2023,Other Roads,2119,1604,952,1547,Annexure 19
+IN-2023-20-SH,India,Punjab,State,2023,State Highways,1762,1330,939,1238,Annexures 14-17
+IN-2023-21-NH,India,Rajasthan,State,2023,National Highways,7179,4172,6955,3653,Annexures 9-12
+IN-2023-21-OR,India,Rajasthan,State,2023,Other Roads,13257,5210,12088,4910,Annexure 19
+IN-2023-21-SH,India,Rajasthan,State,2023,State Highways,4258,2380,3998,2094,Annexures 14-17
+IN-2023-22-NH,India,Sikkim,State,2023,National Highways,83,24,146,24,Annexures 9-12
+IN-2023-22-OR,India,Sikkim,State,2023,Other Roads,54,18,74,17,Annexure 19
+IN-2023-22-SH,India,Sikkim,State,2023,State Highways,45,15,142,15,Annexures 14-17
+IN-2023-23-NH,India,Tamil Nadu,State,2023,National Highways,20582,6258,23575,5850,Annexures 9-12
+IN-2023-23-OR,India,Tamil Nadu,State,2023,Other Roads,23465,5764,24297,5635,Annexure 19
+IN-2023-23-SH,India,Tamil Nadu,State,2023,State Highways,23166,6325,24420,6041,Annexures 14-17
+IN-2023-24-NH,India,Telangana,State,2023,National Highways,8103,3058,7116,2808,Annexures 9-12
+IN-2023-24-OR,India,Telangana,State,2023,Other Roads,12940,3885,12201,3704,Annexure 19
+IN-2023-24-SH,India,Telangana,State,2023,State Highways,1860,717,1705,674,Annexures 14-17
+IN-2023-25-NH,India,Tripura,State,2023,National Highways,255,129,252,121,Annexures 9-12
+IN-2023-25-OR,India,Tripura,State,2023,Other Roads,113,47,132,43,Annexure 19
+IN-2023-25-SH,India,Tripura,State,2023,State Highways,209,85,225,78,Annexures 14-17
+IN-2023-27-NH,India,Uttar Pradesh,State,2023,National Highways,15184,8446,10464,7706,Annexures 9-12
+IN-2023-27-OR,India,Uttar Pradesh,State,2023,Other Roads,18903,9508,13273,8717,Annexure 19
+IN-2023-27-SH,India,Uttar Pradesh,State,2023,State Highways,10447,5698,7361,5230,Annexures 14-17
+IN-2023-26-NH,India,Uttarakhand,State,2023,National Highways,840,564,749,508,Annexures 9-12
+IN-2023-26-OR,India,Uttarakhand,State,2023,Other Roads,568,323,516,266,Annexure 19
+IN-2023-26-SH,India,Uttarakhand,State,2023,State Highways,283,167,223,151,Annexures 14-17
+IN-2023-28-NH,India,West Bengal,State,2023,National Highways,3841,1957,3570,1807,Annexures 9-12
+IN-2023-28-OR,India,West Bengal,State,2023,Other Roads,7460,2826,6604,2689,Annexure 19
+IN-2023-28-SH,India,West Bengal,State,2023,State Highways,2494,1244,2441,1168,Annexures 14-17
+IN-2024-29-NH,India,Andaman and Nicobar Islands,Union Territory,2024,National Highways,52,14,73,11,Annexures 9-12
+IN-2024-29-OR,India,Andaman and Nicobar Islands,Union Territory,2024,Other Roads,46,8,39,8,Annexure 19
+IN-2024-29-SH,India,Andaman and Nicobar Islands,Union Territory,2024,State Highways,37,7,27,7,Annexures 14-17
+IN-2024-01-NH,India,Andhra Pradesh,State,2024,National Highways,8258,4014,8603,3627,Annexures 9-12
+IN-2024-01-OR,India,Andhra Pradesh,State,2024,Other Roads,6893,2423,6922,2304,Annexure 19
+IN-2024-01-SH,India,Andhra Pradesh,State,2024,State Highways,4406,1909,4369,1791,Annexures 14-17
+IN-2024-02-NH,India,Arunachal Pradesh,State,2024,National Highways,145,96,102,85,Annexures 9-12
+IN-2024-02-OR,India,Arunachal Pradesh,State,2024,Other Roads,59,29,40,21,Annexure 19
+IN-2024-02-SH,India,Arunachal Pradesh,State,2024,State Highways,73,43,62,32,Annexures 14-17
+IN-2024-03-NH,India,Assam,State,2024,National Highways,3766,1722,3446,1573,Annexures 9-12
+IN-2024-03-OR,India,Assam,State,2024,Other Roads,2597,1009,2289,996,Annexure 19
+IN-2024-03-SH,India,Assam,State,2024,State Highways,1485,620,1394,607,Annexures 14-17
+IN-2024-04-NH,India,Bihar,State,2024,National Highways,4681,4012,3167,3554,Annexures 9-12
+IN-2024-04-OR,India,Bihar,State,2024,Other Roads,4428,3241,2468,3050,Annexure 19
+IN-2024-04-SH,India,Bihar,State,2024,State Highways,2501,2094,1455,1900,Annexures 14-17
+IN-2024-30-NH,India,Chandigarh,Union Territory,2024,National Highways,13,3,12,3,Annexures 9-12
+IN-2024-30-OR,India,Chandigarh,Union Territory,2024,Other Roads,156,72,121,69,Annexure 19
+IN-2024-30-SH,India,Chandigarh,Union Territory,2024,State Highways,0,0,0,0,Annexures 14-17
+IN-2024-05-NH,India,Chhattisgarh,State,2024,National Highways,4156,1952,3323,1799,Annexures 9-12
+IN-2024-05-OR,India,Chhattisgarh,State,2024,Other Roads,8396,3839,7146,3607,Annexure 19
+IN-2024-05-SH,India,Chhattisgarh,State,2024,State Highways,2305,1154,2015,1057,Annexures 14-17
+IN-2024-31-NH,India,Dadra and Nagar Haveli and Daman and Diu,Union Territory,2024,National Highways,2,1,2,1,Annexures 9-12
+IN-2024-31-OR,India,Dadra and Nagar Haveli and Daman and Diu,Union Territory,2024,Other Roads,95,61,96,54,Annexure 19
+IN-2024-31-SH,India,Dadra and Nagar Haveli and Daman and Diu,Union Territory,2024,State Highways,55,33,38,33,Annexures 14-17
+IN-2024-32-NH,India,Delhi,Union Territory,2024,National Highways,593,258,508,233,Annexures 9-12
+IN-2024-32-OR,India,Delhi,Union Territory,2024,Other Roads,5064,1293,4716,1271,Annexure 19
+IN-2024-32-SH,India,Delhi,Union Territory,2024,State Highways,0,0,0,0,Annexures 14-17
+IN-2024-06-NH,India,Goa,State,2024,National Highways,920,108,257,103,Annexures 9-12
+IN-2024-06-OR,India,Goa,State,2024,Other Roads,1458,153,631,143,Annexure 19
+IN-2024-06-SH,India,Goa,State,2024,State Highways,304,25,153,25,Annexures 14-17
+IN-2024-07-NH,India,Gujarat,State,2024,National Highways,3519,2192,3130,1967,Annexures 9-12
+IN-2024-07-OR,India,Gujarat,State,2024,Other Roads,8133,3296,7501,3114,Annexure 19
+IN-2024-07-SH,India,Gujarat,State,2024,State Highways,3936,2229,4309,2007,Annexures 14-17
+IN-2024-08-NH,India,Haryana,State,2024,National Highways,3844,2052,2866,1895,Annexures 9-12
+IN-2024-08-OR,India,Haryana,State,2024,Other Roads,4652,1973,3946,1906,Annexure 19
+IN-2024-08-SH,India,Haryana,State,2024,State Highways,1310,664,1102,588,Annexures 14-17
+IN-2024-09-NH,India,Himachal Pradesh,State,2024,National Highways,1018,312,1563,283,Annexures 9-12
+IN-2024-09-OR,India,Himachal Pradesh,State,2024,Other Roads,794,429,1088,347,Annexure 19
+IN-2024-09-SH,India,Himachal Pradesh,State,2024,State Highways,344,128,575,111,Annexures 14-17
+IN-2024-33-NH,India,Jammu and Kashmir,Union Territory,2024,National Highways,2120,271,2270,252,Annexures 9-12
+IN-2024-33-OR,India,Jammu and Kashmir,Union Territory,2024,Other Roads,3066,485,4042,355,Annexure 19
+IN-2024-33-SH,India,Jammu and Kashmir,Union Territory,2024,State Highways,622,75,1508,69,Annexures 14-17
+IN-2024-10-NH,India,Jharkhand,State,2024,National Highways,2039,1686,1185,1513,Annexures 9-12
+IN-2024-10-OR,India,Jharkhand,State,2024,Other Roads,2044,1556,1335,1459,Annexure 19
+IN-2024-10-SH,India,Jharkhand,State,2024,State Highways,1113,872,746,801,Annexures 14-17
+IN-2024-11-NH,India,Karnataka,State,2024,National Highways,14208,4278,18020,3943,Annexures 9-12
+IN-2024-11-OR,India,Karnataka,State,2024,Other Roads,18097,4668,20243,4452,Annexure 19
+IN-2024-11-SH,India,Karnataka,State,2024,State Highways,10757,3444,14328,3221,Annexures 14-17
+IN-2024-12-NH,India,Kerala,State,2024,National Highways,9757,940,11060,883,Annexures 9-12
+IN-2024-12-OR,India,Kerala,State,2024,Other Roads,28131,2069,31290,1987,Annexure 19
+IN-2024-12-SH,India,Kerala,State,2024,State Highways,10946,871,12446,832,Annexures 14-17
+IN-2024-34-NH,India,Ladakh,Union Territory,2024,National Highways,191,45,239,43,Annexures 9-12
+IN-2024-34-OR,India,Ladakh,Union Territory,2024,Other Roads,14,2,12,2,Annexure 19
+IN-2024-34-SH,India,Ladakh,Union Territory,2024,State Highways,59,14,72,14,Annexures 14-17
+IN-2024-35-NH,India,Lakshadweep,Union Territory,2024,National Highways,0,0,0,0,Annexures 9-12
+IN-2024-35-OR,India,Lakshadweep,Union Territory,2024,Other Roads,0,0,0,0,Annexure 19
+IN-2024-35-SH,India,Lakshadweep,Union Territory,2024,State Highways,0,0,0,0,Annexures 14-17
+IN-2024-13-NH,India,Madhya Pradesh,State,2024,National Highways,13937,4644,13922,4267,Annexures 9-12
+IN-2024-13-OR,India,Madhya Pradesh,State,2024,Other Roads,31414,6902,32173,6426,Annexure 19
+IN-2024-13-SH,India,Madhya Pradesh,State,2024,State Highways,11318,3245,12107,2968,Annexures 14-17
+IN-2024-14-NH,India,Maharashtra,State,2024,National Highways,11285,5812,9723,5290,Annexures 9-12
+IN-2024-14-OR,India,Maharashtra,State,2024,Other Roads,19019,6734,16209,6359,Annexure 19
+IN-2024-14-SH,India,Maharashtra,State,2024,State Highways,5814,3169,4603,2916,Annexures 14-17
+IN-2024-15-NH,India,Manipur,State,2024,National Highways,210,49,338,46,Annexures 9-12
+IN-2024-15-OR,India,Manipur,State,2024,Other Roads,44,13,56,12,Annexure 19
+IN-2024-15-SH,India,Manipur,State,2024,State Highways,45,10,68,10,Annexures 14-17
+IN-2024-16-NH,India,Meghalaya,State,2024,National Highways,135,102,107,89,Annexures 9-12
+IN-2024-16-OR,India,Meghalaya,State,2024,Other Roads,93,70,77,66,Annexure 19
+IN-2024-16-SH,India,Meghalaya,State,2024,State Highways,41,25,44,24,Annexures 14-17
+IN-2024-17-NH,India,Mizoram,State,2024,National Highways,69,66,69,60,Annexures 9-12
+IN-2024-17-OR,India,Mizoram,State,2024,Other Roads,11,11,26,10,Annexure 19
+IN-2024-17-SH,India,Mizoram,State,2024,State Highways,38,33,34,31,Annexures 14-17
+IN-2024-18-NH,India,Nagaland,State,2024,National Highways,86,37,132,35,Annexures 9-12
+IN-2024-18-OR,India,Nagaland,State,2024,Other Roads,29,16,32,13,Annexure 19
+IN-2024-18-SH,India,Nagaland,State,2024,State Highways,14,9,14,8,Annexures 14-17
+IN-2024-19-NH,India,Odisha,State,2024,National Highways,4555,2358,4257,2186,Annexures 9-12
+IN-2024-19-OR,India,Odisha,State,2024,Other Roads,5550,2621,4636,2518,Annexure 19
+IN-2024-19-SH,India,Odisha,State,2024,State Highways,2270,1163,1877,1075,Annexures 14-17
+IN-2024-36-NH,India,Puducherry,Union Territory,2024,National Highways,631,105,679,104,Annexures 9-12
+IN-2024-36-OR,India,Puducherry,Union Territory,2024,Other Roads,451,65,496,64,Annexure 19
+IN-2024-36-SH,India,Puducherry,Union Territory,2024,State Highways,349,48,385,48,Annexures 14-17
+IN-2024-20-NH,India,Punjab,State,2024,National Highways,1912,1562,1171,1446,Annexures 9-12
+IN-2024-20-OR,India,Punjab,State,2024,Other Roads,2878,2174,1488,2058,Annexure 19
+IN-2024-20-SH,India,Punjab,State,2024,State Highways,1273,1023,674,941,Annexures 14-17
+IN-2024-21-NH,India,Rajasthan,State,2024,National Highways,7174,4285,6809,3694,Annexures 9-12
+IN-2024-21-OR,India,Rajasthan,State,2024,Other Roads,13358,5162,12007,4925,Annexure 19
+IN-2024-21-SH,India,Rajasthan,State,2024,State Highways,4306,2343,4111,2156,Annexures 14-17
+IN-2024-22-NH,India,Sikkim,State,2024,National Highways,56,24,110,24,Annexures 9-12
+IN-2024-22-OR,India,Sikkim,State,2024,Other Roads,44,19,53,19,Annexure 19
+IN-2024-22-SH,India,Sikkim,State,2024,State Highways,49,24,101,20,Annexures 14-17
+IN-2024-23-NH,India,Tamil Nadu,State,2024,National Highways,20672,6376,23292,5957,Annexures 9-12
+IN-2024-23-OR,India,Tamil Nadu,State,2024,Other Roads,24850,6004,25293,5872,Annexure 19
+IN-2024-23-SH,India,Tamil Nadu,State,2024,State Highways,22004,6069,22908,5811,Annexures 14-17
+IN-2024-24-NH,India,Telangana,State,2024,National Highways,8599,3066,7876,2832,Annexures 9-12
+IN-2024-24-OR,India,Telangana,State,2024,Other Roads,15359,4197,13967,4020,Annexure 19
+IN-2024-24-SH,India,Telangana,State,2024,State Highways,2028,686,1815,643,Annexures 14-17
+IN-2024-25-NH,India,Tripura,State,2024,National Highways,242,114,282,103,Annexures 9-12
+IN-2024-25-OR,India,Tripura,State,2024,Other Roads,99,39,89,37,Annexure 19
+IN-2024-25-SH,India,Tripura,State,2024,State Highways,237,73,251,73,Annexures 14-17
+IN-2024-27-NH,India,Uttar Pradesh,State,2024,National Highways,17113,9560,12677,8737,Annexures 9-12
+IN-2024-27-OR,India,Uttar Pradesh,State,2024,Other Roads,19063,9316,14341,8499,Annexure 19
+IN-2024-27-SH,India,Uttar Pradesh,State,2024,State Highways,9876,5242,7647,4777,Annexures 14-17
+IN-2024-26-NH,India,Uttarakhand,State,2024,National Highways,828,543,730,482,Annexures 9-12
+IN-2024-26-OR,India,Uttarakhand,State,2024,Other Roads,622,364,543,278,Annexure 19
+IN-2024-26-SH,India,Uttarakhand,State,2024,State Highways,297,183,274,169,Annexures 14-17
+IN-2024-28-NH,India,West Bengal,State,2024,National Highways,4172,2113,3868,1923,Annexures 9-12
+IN-2024-28-OR,India,West Bengal,State,2024,Other Roads,6204,2813,5792,2622,Annexure 19
+IN-2024-28-SH,India,West Bengal,State,2024,State Highways,3326,1750,2858,1627,Annexures 14-17
+IN-2025-29-NH,India,Andaman and Nicobar Islands,Union Territory,2025,National Highways,72,7,98,7,Annexures 9-12
+IN-2025-29-OR,India,Andaman and Nicobar Islands,Union Territory,2025,Other Roads,59,6,52,6,Annexure 19
+IN-2025-29-SH,India,Andaman and Nicobar Islands,Union Territory,2025,State Highways,49,8,49,8,Annexures 14-17
+IN-2025-01-NH,India,Andhra Pradesh,State,2025,National Highways,8637,4205,8792,3793,Annexures 9-12
+IN-2025-01-OR,India,Andhra Pradesh,State,2025,Other Roads,6660,2564,6238,2479,Annexure 19
+IN-2025-01-SH,India,Andhra Pradesh,State,2025,State Highways,4077,1855,4131,1716,Annexures 14-17
+IN-2025-02-NH,India,Arunachal Pradesh,State,2025,National Highways,139,105,84,90,Annexures 9-12
+IN-2025-02-OR,India,Arunachal Pradesh,State,2025,Other Roads,51,29,31,18,Annexure 19
+IN-2025-02-SH,India,Arunachal Pradesh,State,2025,State Highways,64,47,51,30,Annexures 14-17
+IN-2025-03-NH,India,Assam,State,2025,National Highways,3417,1571,3163,1491,Annexures 9-12
+IN-2025-03-OR,India,Assam,State,2025,Other Roads,2683,1194,2273,1126,Annexure 19
+IN-2025-03-SH,India,Assam,State,2025,State Highways,1881,797,1671,753,Annexures 14-17
+IN-2025-04-NH,India,Bihar,State,2025,National Highways,5155,4515,2847,4067,Annexures 9-12
+IN-2025-04-OR,India,Bihar,State,2025,Other Roads,4965,3733,2496,3515,Annexure 19
+IN-2025-04-SH,India,Bihar,State,2025,State Highways,2495,2101,1456,1909,Annexures 14-17
+IN-2025-30-NH,India,Chandigarh,Union Territory,2025,National Highways,24,18,17,16,Annexures 9-12
+IN-2025-30-OR,India,Chandigarh,Union Territory,2025,Other Roads,167,68,140,67,Annexure 19
+IN-2025-30-SH,India,Chandigarh,Union Territory,2025,State Highways,0,0,0,0,Annexures 14-17
+IN-2025-05-NH,India,Chhattisgarh,State,2025,National Highways,4356,2017,3436,1813,Annexures 9-12
+IN-2025-05-OR,India,Chhattisgarh,State,2025,Other Roads,8830,3812,7600,3616,Annexure 19
+IN-2025-05-SH,India,Chhattisgarh,State,2025,State Highways,2284,1167,2115,1063,Annexures 14-17
+IN-2025-31-NH,India,Dadra and Nagar Haveli and Daman and Diu,Union Territory,2025,National Highways,5,4,2,4,Annexures 9-12
+IN-2025-31-OR,India,Dadra and Nagar Haveli and Daman and Diu,Union Territory,2025,Other Roads,100,71,103,64,Annexure 19
+IN-2025-31-SH,India,Dadra and Nagar Haveli and Daman and Diu,Union Territory,2025,State Highways,48,33,74,31,Annexures 14-17
+IN-2025-32-NH,India,Delhi,Union Territory,2025,National Highways,885,370,661,353,Annexures 9-12
+IN-2025-32-OR,India,Delhi,Union Territory,2025,Other Roads,4804,1247,4653,1225,Annexure 19
+IN-2025-32-SH,India,Delhi,Union Territory,2025,State Highways,0,0,0,0,Annexures 14-17
+IN-2025-06-NH,India,Goa,State,2025,National Highways,828,104,373,98,Annexures 9-12
+IN-2025-06-OR,India,Goa,State,2025,Other Roads,1314,136,506,135,Annexure 19
+IN-2025-06-SH,India,Goa,State,2025,State Highways,228,33,170,29,Annexures 14-17
+IN-2025-07-NH,India,Gujarat,State,2025,National Highways,3764,2358,3449,2154,Annexures 9-12
+IN-2025-07-OR,India,Gujarat,State,2025,Other Roads,8333,3273,7901,3083,Annexure 19
+IN-2025-07-SH,India,Gujarat,State,2025,State Highways,4107,2452,4139,2208,Annexures 14-17
+IN-2025-08-NH,India,Haryana,State,2025,National Highways,4007,2146,3115,2017,Annexures 9-12
+IN-2025-08-OR,India,Haryana,State,2025,Other Roads,4949,2055,4307,1983,Annexure 19
+IN-2025-08-SH,India,Haryana,State,2025,State Highways,1396,684,1316,603,Annexures 14-17
+IN-2025-09-NH,India,Himachal Pradesh,State,2025,National Highways,909,310,1300,284,Annexures 9-12
+IN-2025-09-OR,India,Himachal Pradesh,State,2025,Other Roads,697,351,1231,286,Annexure 19
+IN-2025-09-SH,India,Himachal Pradesh,State,2025,State Highways,326,127,481,106,Annexures 14-17
+IN-2025-33-NH,India,Jammu and Kashmir,Union Territory,2025,National Highways,2019,380,2176,340,Annexures 9-12
+IN-2025-33-OR,India,Jammu and Kashmir,Union Territory,2025,Other Roads,2766,444,3887,380,Annexure 19
+IN-2025-33-SH,India,Jammu and Kashmir,Union Territory,2025,State Highways,536,101,1380,88,Annexures 14-17
+IN-2025-10-NH,India,Jharkhand,State,2025,National Highways,2203,1816,1406,1642,Annexures 9-12
+IN-2025-10-OR,India,Jharkhand,State,2025,Other Roads,2527,1916,1549,1767,Annexure 19
+IN-2025-10-SH,India,Jharkhand,State,2025,State Highways,978,801,631,734,Annexures 14-17
+IN-2025-11-NH,India,Karnataka,State,2025,National Highways,14374,4489,18354,4079,Annexures 9-12
+IN-2025-11-OR,India,Karnataka,State,2025,Other Roads,18527,4582,21841,4398,Annexure 19
+IN-2025-11-SH,India,Karnataka,State,2025,State Highways,10240,3272,13935,3067,Annexures 14-17
+IN-2025-12-NH,India,Kerala,State,2025,National Highways,8943,891,10429,834,Annexures 9-12
+IN-2025-12-OR,India,Kerala,State,2025,Other Roads,29683,1932,33454,1861,Annexure 19
+IN-2025-12-SH,India,Kerala,State,2025,State Highways,11262,949,13099,906,Annexures 14-17
+IN-2025-34-NH,India,Ladakh,Union Territory,2025,National Highways,230,45,247,32,Annexures 9-12
+IN-2025-34-OR,India,Ladakh,Union Territory,2025,Other Roads,41,6,70,5,Annexure 19
+IN-2025-34-SH,India,Ladakh,Union Territory,2025,State Highways,98,13,94,13,Annexures 14-17
+IN-2025-35-NH,India,Lakshadweep,Union Territory,2025,National Highways,0,0,0,0,Annexures 9-12
+IN-2025-35-OR,India,Lakshadweep,Union Territory,2025,Other Roads,4,1,3,1,Annexure 19
+IN-2025-35-SH,India,Lakshadweep,Union Territory,2025,State Highways,0,0,0,0,Annexures 14-17
+IN-2025-13-NH,India,Madhya Pradesh,State,2025,National Highways,14233,5009,14902,4498,Annexures 9-12
+IN-2025-13-OR,India,Madhya Pradesh,State,2025,Other Roads,32277,7517,33555,6969,Annexure 19
+IN-2025-13-SH,India,Madhya Pradesh,State,2025,State Highways,11673,3450,12506,3102,Annexures 14-17
+IN-2025-14-NH,India,Maharashtra,State,2025,National Highways,11381,5941,10611,5429,Annexures 9-12
+IN-2025-14-OR,India,Maharashtra,State,2025,Other Roads,19640,6862,17366,6478,Annexure 19
+IN-2025-14-SH,India,Maharashtra,State,2025,State Highways,5745,3227,4896,2946,Annexures 14-17
+IN-2025-15-NH,India,Manipur,State,2025,National Highways,201,60,339,55,Annexures 9-12
+IN-2025-15-OR,India,Manipur,State,2025,Other Roads,60,15,77,15,Annexure 19
+IN-2025-15-SH,India,Manipur,State,2025,State Highways,60,20,102,17,Annexures 14-17
+IN-2025-16-NH,India,Meghalaya,State,2025,National Highways,145,122,110,105,Annexures 9-12
+IN-2025-16-OR,India,Meghalaya,State,2025,Other Roads,105,60,172,58,Annexure 19
+IN-2025-16-SH,India,Meghalaya,State,2025,State Highways,30,25,32,22,Annexures 14-17
+IN-2025-17-NH,India,Mizoram,State,2025,National Highways,66,47,44,45,Annexures 9-12
+IN-2025-17-OR,India,Mizoram,State,2025,Other Roads,15,18,12,15,Annexure 19
+IN-2025-17-SH,India,Mizoram,State,2025,State Highways,30,30,13,25,Annexures 14-17
+IN-2025-18-NH,India,Nagaland,State,2025,National Highways,85,38,97,32,Annexures 9-12
+IN-2025-18-OR,India,Nagaland,State,2025,Other Roads,14,10,17,10,Annexure 19
+IN-2025-18-SH,India,Nagaland,State,2025,State Highways,12,7,8,6,Annexures 14-17
+IN-2025-19-NH,India,Odisha,State,2025,National Highways,4598,2338,3934,2179,Annexures 9-12
+IN-2025-19-OR,India,Odisha,State,2025,Other Roads,5923,2930,4933,2817,Annexure 19
+IN-2025-19-SH,India,Odisha,State,2025,State Highways,2261,1215,1939,1119,Annexures 14-17
+IN-2025-36-NH,India,Puducherry,Union Territory,2025,National Highways,535,81,550,73,Annexures 9-12
+IN-2025-36-OR,India,Puducherry,Union Territory,2025,Other Roads,483,67,610,64,Annexure 19
+IN-2025-36-SH,India,Puducherry,Union Territory,2025,State Highways,375,90,509,81,Annexures 14-17
+IN-2025-20-NH,India,Punjab,State,2025,National Highways,2180,1764,1254,1570,Annexures 9-12
+IN-2025-20-OR,India,Punjab,State,2025,Other Roads,2494,1887,1345,1832,Annexure 19
+IN-2025-20-SH,India,Punjab,State,2025,State Highways,1607,1281,905,1173,Annexures 14-17
+IN-2025-21-NH,India,Rajasthan,State,2025,National Highways,7083,4435,7202,3850,Annexures 9-12
+IN-2025-21-OR,India,Rajasthan,State,2025,Other Roads,12525,5143,11294,4862,Annexure 19
+IN-2025-21-SH,India,Rajasthan,State,2025,State Highways,4212,2491,4023,2209,Annexures 14-17
+IN-2025-22-NH,India,Sikkim,State,2025,National Highways,51,24,114,17,Annexures 9-12
+IN-2025-22-OR,India,Sikkim,State,2025,Other Roads,51,25,79,25,Annexure 19
+IN-2025-22-SH,India,Sikkim,State,2025,State Highways,42,20,41,20,Annexures 14-17
+IN-2025-23-NH,India,Tamil Nadu,State,2025,National Highways,21921,6496,25224,6130,Annexures 9-12
+IN-2025-23-OR,India,Tamil Nadu,State,2025,Other Roads,26579,6221,27357,6070,Annexure 19
+IN-2025-23-SH,India,Tamil Nadu,State,2025,State Highways,22721,5786,23837,5556,Annexures 14-17
+IN-2025-24-NH,India,Telangana,State,2025,National Highways,9655,3002,9040,2778,Annexures 9-12
+IN-2025-24-OR,India,Telangana,State,2025,Other Roads,15605,4027,14111,3870,Annexure 19
+IN-2025-24-SH,India,Telangana,State,2025,State Highways,1976,658,1815,614,Annexures 14-17
+IN-2025-25-NH,India,Tripura,State,2025,National Highways,223,101,253,90,Annexures 9-12
+IN-2025-25-OR,India,Tripura,State,2025,Other Roads,107,41,121,37,Annexure 19
+IN-2025-25-SH,India,Tripura,State,2025,State Highways,197,55,232,55,Annexures 14-17
+IN-2025-27-NH,India,Uttar Pradesh,State,2025,National Highways,16975,10042,12744,8949,Annexures 9-12
+IN-2025-27-OR,India,Uttar Pradesh,State,2025,Other Roads,23283,11481,17661,10594,Annexure 19
+IN-2025-27-SH,India,Uttar Pradesh,State,2025,State Highways,10511,5682,8464,5199,Annexures 14-17
+IN-2025-26-NH,India,Uttarakhand,State,2025,National Highways,823,563,859,492,Annexures 9-12
+IN-2025-26-OR,India,Uttarakhand,State,2025,Other Roads,487,270,497,229,Annexure 19
+IN-2025-26-SH,India,Uttarakhand,State,2025,State Highways,363,218,378,193,Annexures 14-17
+IN-2025-28-NH,India,West Bengal,State,2025,National Highways,4500,2230,4485,2022,Annexures 9-12
+IN-2025-28-OR,India,West Bengal,State,2025,Other Roads,7640,2862,7612,2699,Annexure 19
+IN-2025-28-SH,India,West Bengal,State,2025,State Highways,2991,1574,2964,1448,Annexures 14-17
